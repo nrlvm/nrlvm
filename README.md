@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=190&section=header&text=Makhmudali%20Naraliev&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Senior%20Flutter%20Developer%20%C2%B7%20iOS%20%26%20Android&descSize=17&descAlignY=58" width="100%" alt="Makhmudali Naraliev — Senior Flutter Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=190&section=header&text=Makhmudali%20Naraliev&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Senior%20Flutter%20Developer%20%C2%B7%20iOS%20and%20Android&descSize=17&descAlignY=58" width="100%" alt="Makhmudali Naraliev — Senior Flutter Developer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=13B9FD&center=true&vCenter=true&width=560&lines=4%2B+years+of+commercial+Flutter+development;Solo-built+a+240%2B+screen+booking+app;Performance%2C+refactoring%2C+native+integrations;Open+to+freelance+and+remote+work" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=13B9FD&center=true&vCenter=true&width=560&lines=4%2B+years+of+commercial+Flutter+development;Solo-built+a+production+booking+app;Performance%2C+refactoring%2C+native+integrations;Open+to+freelance+and+remote+work" alt="Typing intro"/>
 
-<a href="https://t.me/nrlvm03"><img src="https://img.shields.io/badge/Telegram-@nrlvm03-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<a href="https://t.me/nrlvm04"><img src="https://img.shields.io/badge/Telegram-@nrlvm04-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 <a href="mailto:nrlvm03@gmail.com"><img src="https://img.shields.io/badge/Email-nrlvm03@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=nrlvm&style=for-the-badge&color=02569B&label=Profile+views" alt="Profile views"/>
 
@@ -14,20 +14,28 @@
 
 Flutter developer from Tashkent with 4+ years of commercial experience in product and outsourcing teams.
 
-- 🛠 Built a production booking app for beauty professionals and salons **from scratch, solo**: 240+ screens, 20+ feature modules, ~5,000 automated tests.
+- 🛠 Built a production booking app for beauty professionals and salons **from scratch, solo**: 20+ feature modules, ~5,000 automated tests, live on the App Store.
 - ⚡ Strong in performance optimization, legacy refactoring, native integrations (Pigeon, Bluetooth) and offline-first architecture.
 - 💼 Open to freelance: end-to-end apps, bug fixing, performance tuning, refactoring, feature work.
 
-## Apps I've worked on
+## Currently working on
 
-Most of my commercial code lives in private company repositories. Here are the apps you can install:
+At **Orb IT** — client projects and in-house products. Most commercial code lives in private repositories, so here are the apps you can install.
 
-| App | What I did | Stores |
+| App | What I do | Stores |
 | --- | --- | --- |
-| **Aura Booking Partner**<br><sub>booking platform for beauty pros & salons</sub> | Sole mobile developer: built the app from scratch, 240+ screens, analytics, roles & permissions, ~5,000 tests | <a href="https://apps.apple.com/uz/app/aura-booking-partner/id6821908614"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a> |
-| **Space Gaming Club**<br><sub>gaming club app</sub> | PC booking on a floor map, video-heavy kitchen menu optimization, loot cases, seasonal icons via Remote Config | <a href="https://apps.apple.com/uz/app/space-gaming-club/id6755298050"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=uz.orbit.space_mobile_2"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
-| **DiscountApp**<br><sub>discounts & cashback</sub> | Faster startup, refactoring of a laggy app, lazy catalog loading, bonus wheel, subscriptions & paywall, maps | <a href="https://apps.apple.com/uz/app/discountapp/id6751641515"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=uz.comingsoon.discontapp"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
+| **Aura Booking Partner**<br><sub>booking platform for beauty pros & salons</sub> | Sole mobile developer: built the app from scratch — bookings, schedules, analytics, staff roles & permissions, ~5,000 tests | <a href="https://apps.apple.com/uz/app/aura-booking-partner/id6821908614"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a> |
+| **Space Gaming Club**<br><sub>gaming club app</sub> | PC booking on a floor map, video-heavy kitchen menu optimization, loot cases, seasonal app icons via Remote Config | <a href="https://apps.apple.com/uz/app/space-gaming-club/id6755298050"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=uz.orbit.space_mobile_2"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
+| **Space Fusion**<br><sub>in-venue tablet menu</sub> | Kitchen menu extracted into a standalone tablet app: catalog, cart, cash orders | TestFlight only |
 | **Space ELD**<br><sub>under NDA</sub> | Native SDK via Pigeon (Kotlin/Swift), Bluetooth channel to PT30 ELD hardware, offline-first sync | — |
+
+## Previously
+
+| Project | What I did | Stores |
+| --- | --- | --- |
+| **DiscountApp**<br><sub>discounts & cashback · 2026</sub> | Faster startup, refactoring of a laggy app, lazy catalog loading, bonus wheel, subscriptions & paywall, maps | <a href="https://apps.apple.com/uz/app/discountapp/id6751641515"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=uz.comingsoon.discontapp"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
+| **IOSYSEDU**<br><sub>EdTech for schools · 2025</sub> | Architecture (Clean + BLoC), retry manager, force update, deep links, performance and memory profiling, code review | private |
+| **Nazirov LLC**<br><sub>outsourcing · 2021–2024</sub> | 5 commercial apps from MVP to production: social platform with real-time chat, religious app with audio player, textile e-commerce with Payme/Click, taxi driver app, freight logistics | private |
 
 ## Tech stack
 
