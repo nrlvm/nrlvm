@@ -1,0 +1,70 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=190&section=header&text=Makhmudali%20Naraliev&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Senior%20Flutter%20Developer%20%C2%B7%20iOS%20%26%20Android&descSize=17&descAlignY=58" width="100%" alt="Makhmudali Naraliev — Senior Flutter Developer"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=13B9FD&center=true&vCenter=true&width=560&lines=4%2B+years+of+commercial+Flutter+development;Solo-built+a+240%2B+screen+booking+app;Performance%2C+refactoring%2C+native+integrations;Open+to+freelance+and+remote+work" alt="Typing intro"/>
+
+<a href="https://t.me/nrlvm03"><img src="https://img.shields.io/badge/Telegram-@nrlvm03-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<a href="mailto:nrlvm03@gmail.com"><img src="https://img.shields.io/badge/Email-nrlvm03@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=nrlvm&style=for-the-badge&color=02569B&label=Profile+views" alt="Profile views"/>
+
+</div>
+
+## About me
+
+Flutter developer from Tashkent with 4+ years of commercial experience in product and outsourcing teams.
+
+- 🛠 Built a production booking app for beauty professionals and salons **from scratch, solo**: 240+ screens, 20+ feature modules, ~5,000 automated tests.
+- ⚡ Strong in performance optimization, legacy refactoring, native integrations (Pigeon, Bluetooth) and offline-first architecture.
+- 💼 Open to freelance: end-to-end apps, bug fixing, performance tuning, refactoring, feature work.
+
+## Apps I've worked on
+
+Most of my commercial code lives in private company repositories. Here are the apps you can install:
+
+| App | What I did | Stores |
+| --- | --- | --- |
+| **Aura Booking Partner**<br><sub>booking platform for beauty pros & salons</sub> | Sole mobile developer: built the app from scratch, 240+ screens, analytics, roles & permissions, ~5,000 tests | <a href="https://apps.apple.com/uz/app/aura-booking-partner/id6821908614"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a> |
+| **Space Gaming Club**<br><sub>gaming club app</sub> | PC booking on a floor map, video-heavy kitchen menu optimization, loot cases, seasonal icons via Remote Config | <a href="https://apps.apple.com/uz/app/space-gaming-club/id6755298050"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=uz.orbit.space_mobile_2"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
+| **DiscountApp**<br><sub>discounts & cashback</sub> | Faster startup, refactoring of a laggy app, lazy catalog loading, bonus wheel, subscriptions & paywall, maps | <a href="https://apps.apple.com/uz/app/discountapp/id6751641515"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=uz.comingsoon.discontapp"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
+| **Space ELD**<br><sub>under NDA</sub> | Native SDK via Pigeon (Kotlin/Swift), Bluetooth channel to PT30 ELD hardware, offline-first sync | — |
+
+## Tech stack
+
+<p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+<img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/BLoC-0B7FD4?style=for-the-badge" alt="BLoC"/>
+<img src="https://img.shields.io/badge/Riverpod-00B4AB?style=for-the-badge" alt="Riverpod"/>
+<img src="https://img.shields.io/badge/Clean_Architecture-333333?style=for-the-badge" alt="Clean Architecture"/>
+<img src="https://img.shields.io/badge/Pigeon-555555?style=for-the-badge" alt="Pigeon"/>
+<img src="https://img.shields.io/badge/Offline--first-4C566A?style=for-the-badge" alt="Offline-first"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+<img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry"/>
+<img src="https://img.shields.io/badge/OneSignal-E54B4D?style=for-the-badge" alt="OneSignal"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+<img src="https://img.shields.io/badge/Hive-FFA000?style=for-the-badge" alt="Hive"/>
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
+</p>
+
+## Languages
+
+🇺🇿 Uzbek — fluent · 🇷🇺 Russian — native · 🇬🇧 English — B2
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/nrlvm/nrlvm/output/github-snake-dark.svg" width="100%" alt="Contribution snake"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:13B9FD,100:02569B&height=110&section=footer" width="100%" alt=""/>
+
+</div>
