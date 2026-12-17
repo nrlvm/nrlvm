@@ -71,8 +71,6 @@ At **Orb IT** — client projects and in-house products. Most commercial code li
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nrlvm/nrlvm/output/github-snake-dark.svg" width="100%" alt="Contribution snake"/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:13B9FD,100:02569B&height=110&section=footer" width="100%" alt=""/>
 
 </div>
