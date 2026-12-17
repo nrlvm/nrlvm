@@ -10,13 +10,28 @@
 
 </div>
 
-## About me
+## 👋 About me
 
-Flutter developer from Tashkent with 4+ years of commercial experience in product and outsourcing teams.
+I'm a Flutter developer from Tashkent with 4+ years of commercial experience, in both outsourcing and product teams. I've shipped apps for booking, e-commerce, EdTech, logistics, gaming clubs and ELD hardware, and taken several of them from an empty repository to the App Store and Google Play.
 
-- 🛠 Built a production booking app for beauty professionals and salons **from scratch, solo**: 20+ feature modules, ~5,000 automated tests, live on the App Store.
-- ⚡ Strong in performance optimization, legacy refactoring, native integrations (Pigeon, Bluetooth) and offline-first architecture.
-- 💼 Open to freelance: end-to-end apps, bug fixing, performance tuning, refactoring, feature work.
+What I enjoy most is making apps that feel fast and stay easy to change: untangling legacy code, fixing slow startups and janky screens, and building features on an architecture that the next developer won't be afraid to touch. My largest project so far is a booking platform for beauty professionals that I built **from scratch, solo**: 20+ feature modules, ~5,000 automated tests, live on the App Store.
+
+## 💼 What you can come to me for
+
+- **A new app, end to end** — from MVP scope and architecture to store release and updates after launch.
+- **Rescuing an existing app** — slow startup, lags, memory leaks, crashes, code nobody wants to touch.
+- **Refactoring and architecture** — moving a growing codebase to Clean Architecture + BLoC/Riverpod without stopping feature work.
+- **Native integrations** — platform SDKs via Pigeon (Kotlin/Swift), Bluetooth devices, payments, maps, push notifications.
+- **Offline-first apps** — local storage, sync and conflict handling for apps that must work without a network.
+- **Code review and mentoring** for Flutter teams.
+
+## 🧭 How I work
+
+- **Architecture first.** Clear layers and feature modules, so new screens are added rather than wedged in.
+- **Tests as a habit.** Unit, widget and BLoC tests are part of a feature, not a separate task for later.
+- **Measure, then optimize.** DevTools profiling, memory snapshots and startup traces before touching code.
+- **Production-ready by default.** Crash reporting, force update, deep links, remote config and analytics from the first release.
+- **Clear communication.** Honest estimates, regular updates and a demo build you can try at every stage.
 
 ## Currently working on
 
@@ -68,6 +83,10 @@ At **Orb IT** — client projects and in-house products. Most commercial code li
 ## Languages
 
 🇺🇿 Uzbek — fluent · 🇷🇺 Russian — native · 🇬🇧 English — B2
+
+## 📬 How to reach me
+
+Have an app that needs to be built, sped up or cleaned up? Write to me on [Telegram](https://t.me/nrlvm04) or by [email](mailto:nrlvm03@gmail.com) — I usually reply the same day.
 
 <div align="center">
 
